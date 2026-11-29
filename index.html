@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101111">
+  <meta name="description" content="个人网站，收录个人项目、工作经历和教育背景。">
+  <title>FRAME / ARCHIVE — 个人网站</title>
+  <link rel="stylesheet" href="style.css?v=lime">
+  <script defer src="content.js?v=about"></script>
+  <script defer src="interface.js?v=ja-about"></script>
+  <script defer src="site.js?v=about-organizations"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main" data-text="skip">跳至正文</a>
+  <header class="site-header shell">
+    <a class="wordmark" href="#top"><span class="mark" aria-hidden="true">✳</span><span data-brand>FRAME / ARCHIVE</span></a>
+    <nav aria-label="主导航" data-label="navigation">
+      <a href="#resume" data-text="about">关于我</a><a href="#work" data-text="projects">项目</a><a class="nav-contact" href="#contact"><span data-text="contact">联系</span><i aria-hidden="true"></i></a>
+    </nav>
+    <div class="language-switch" role="group" aria-label="网站语言" data-label="languages">
+      <button type="button" data-language="zh-CN" lang="zh-CN" aria-pressed="true">中文</button>
+      <button type="button" data-language="en" lang="en" aria-pressed="false">English</button>
+      <button type="button" data-language="ja" lang="ja" aria-pressed="false">日本語</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="profile-name">
+      <div class="hero-media" aria-hidden="true"><img src="assets/hero.jpg" alt="" fetchpriority="high" id="hero-image"></div>
+      <div class="hero-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="hero-inner shell">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="accent-rule"></span><span data-text="website">个人网站</span></p>
+          <h1 id="profile-name">你的名字</h1>
+          <p id="profile-role" class="profile-role" hidden></p>
+          <p class="hero-description" id="profile-bio">在这里写一句自我介绍，例如你的职业方向、专长或正在做的事。</p>
+          <div class="hero-links">
+            <a href="#work" class="primary" data-text="browseProjects">浏览项目</a>
+            <a href="#resume" class="secondary" data-text="about">关于我</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about shell" id="resume" aria-labelledby="about-title">
+      <span class="accent-rule" aria-hidden="true"></span>
+      <h2 id="about-title" data-text="about">关于我</h2>
+      <dl class="about-facts">
+        <div hidden>
+          <dt data-text="highestEducation">最高学历</dt>
+          <dd id="about-degree"></dd>
+        </div>
+        <div hidden>
+          <dt data-text="jobTitle">工作职务</dt>
+          <dd id="about-role"></dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="shell">
+        <div class="work-heading">
+          <div><span class="accent-rule" aria-hidden="true"></span><h2 id="work-title"><span data-text="projectsTitle">我的作品</span><span class="heading-period">.</span></h2></div>
+          <div class="filters" role="group" aria-label="筛选项目" data-label="filters" id="filters" hidden></div>
+        </div>
+        <p id="work-status" class="sr-only" role="status"></p>
+        <div class="project-grid" id="projects"></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="shell contact-inner">
+        <div><span class="accent-rule" aria-hidden="true"></span><h2 id="contact-title"><span data-text="contactTitle">联系方式</span><span class="heading-period">.</span></h2></div>
+        <div class="contact-copy"><p id="contact-note" data-text="contactPending">联系方式待添加</p><a id="email" hidden></a><ul class="socials" id="socials"></ul></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer shell"><a class="wordmark" href="#top"><span class="mark" aria-hidden="true">✳</span><span data-brand>FRAME / ARCHIVE</span></a><a href="#top" class="back" data-text="back">返回顶部</a></footer>
+  <noscript><p class="shell">启用 JavaScript 后即可查看项目和个人信息。</p></noscript>
+</body>
+</html>
