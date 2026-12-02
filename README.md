@@ -4,7 +4,7 @@
 
 1. 在 content.js 的 profile 中填写姓名、职业方向、自我介绍、邮箱和社交链接。hero.image 指定首屏封面。第一屏以浏览项目为主入口，也可直接跳到「关于我」。
 2. 「关于我」先显示最高学历和毕业学校，再显示最新职务和公司名称。用 highest: true 标记最高学历，未标记时显示第一条填写了 degree 的学历。职务按 start（YYYY-MM）排序，日期不在页面显示。
-3. 编辑 projects，填写项目名称、类别、用途、个人贡献和所用技术。源代码、在线体验和下载地址分别填入 links.source、links.demo 和 links.download。真实项目将 sample 设为 false，空链接会自动隐藏。可选填 image 和 alt 来展示项目截图。设置 featured: true 可使用横跨项目区的重点卡片。
+3. 编辑 projects，填写项目名称、类别、用途、个人贡献和所用技术。源代码、在线体验和下载地址分别填入 links.source、links.demo 和 links.download。真实项目将 sample 设为 false，空链接会自动隐藏。可选填 image 和 alt 来展示项目截图。
 4. style.css 负责视觉样式。迁移到其他静态托管平台时，上传本目录下的网站文件。
 
 ## 多语言

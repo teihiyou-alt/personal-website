@@ -6,22 +6,30 @@
   <meta name="theme-color" content="#101111">
   <meta name="description" content="个人网站，收录个人项目、工作经历和教育背景。">
   <title>FRAME / ARCHIVE — 个人网站</title>
-  <link rel="stylesheet" href="style.css?v=lime">
-  <script defer src="content.js?v=about"></script>
-  <script defer src="interface.js?v=ja-about"></script>
-  <script defer src="site.js?v=about-organizations"></script>
+  <script>
+    if (location.hash === "#work" && performance.getEntriesByType("navigation")[0]?.type === "reload") {
+      const url = new URL(location.href);
+      url.hash = "";
+      history.scrollRestoration = "manual";
+      history.replaceState(history.state, "", url);
+      window.addEventListener("pageshow", () => {
+        window.scrollTo({ top: 0, behavior: "instant" });
+      }, { once: true });
+    }
+  </script>
+  <link rel="stylesheet" href="style.css?v=back-arrow-centered">
+  <script defer src="content.js?v=planned-project"></script>
+  <script defer src="interface.js?v=work-cta"></script>
+  <script defer src="site.js?v=equal-projects"></script>
 </head>
 <body id="top">
   <a class="skip" href="#main" data-text="skip">跳至正文</a>
   <header class="site-header shell">
     <a class="wordmark" href="#top"><span class="mark" aria-hidden="true">✳</span><span data-brand>FRAME / ARCHIVE</span></a>
-    <nav aria-label="主导航" data-label="navigation">
-      <a href="#resume" data-text="about">关于我</a><a href="#work" data-text="projects">项目</a><a class="nav-contact" href="#contact"><span data-text="contact">联系</span><i aria-hidden="true"></i></a>
-    </nav>
     <div class="language-switch" role="group" aria-label="网站语言" data-label="languages">
-      <button type="button" data-language="zh-CN" lang="zh-CN" aria-pressed="true">中文</button>
-      <button type="button" data-language="en" lang="en" aria-pressed="false">English</button>
-      <button type="button" data-language="ja" lang="ja" aria-pressed="false">日本語</button>
+      <button type="button" data-language="zh-CN" lang="zh-CN" aria-pressed="true" aria-label="中文"><span class="language-full">中文</span><span class="language-short" aria-hidden="true">中</span></button>
+      <button type="button" data-language="en" lang="en" aria-pressed="false" aria-label="English"><span class="language-full">English</span><span class="language-short" aria-hidden="true">EN</span></button>
+      <button type="button" data-language="ja" lang="ja" aria-pressed="false" aria-label="日本語"><span class="language-full">日本語</span><span class="language-short" aria-hidden="true">日</span></button>
     </div>
   </header>
 
@@ -36,8 +44,8 @@
           <p id="profile-role" class="profile-role" hidden></p>
           <p class="hero-description" id="profile-bio">在这里写一句自我介绍，例如你的职业方向、专长或正在做的事。</p>
           <div class="hero-links">
-            <a href="#work" class="primary" data-text="browseProjects">浏览项目</a>
             <a href="#resume" class="secondary" data-text="about">关于我</a>
+            <a href="#work" class="primary" data-text="projects">我的作品</a>
           </div>
         </div>
       </div>
@@ -61,7 +69,7 @@
     <section class="work" id="work" aria-labelledby="work-title">
       <div class="shell">
         <div class="work-heading">
-          <div><span class="accent-rule" aria-hidden="true"></span><h2 id="work-title"><span data-text="projectsTitle">我的作品</span><span class="heading-period">.</span></h2></div>
+          <div><span class="accent-rule" aria-hidden="true"></span><h2 id="work-title"><span data-text="projectsTitle">我的作品</span></h2></div>
           <div class="filters" role="group" aria-label="筛选项目" data-label="filters" id="filters" hidden></div>
         </div>
         <p id="work-status" class="sr-only" role="status"></p>
@@ -71,13 +79,13 @@
 
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <div class="shell contact-inner">
-        <div><span class="accent-rule" aria-hidden="true"></span><h2 id="contact-title"><span data-text="contactTitle">联系方式</span><span class="heading-period">.</span></h2></div>
+        <div><span class="accent-rule" aria-hidden="true"></span><h2 id="contact-title" data-text="contactTitle">联系方式</h2></div>
         <div class="contact-copy"><p id="contact-note" data-text="contactPending">联系方式待添加</p><a id="email" hidden></a><ul class="socials" id="socials"></ul></div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer shell"><a class="wordmark" href="#top"><span class="mark" aria-hidden="true">✳</span><span data-brand>FRAME / ARCHIVE</span></a><a href="#top" class="back" data-text="back">返回顶部</a></footer>
+  <footer class="site-footer shell"><a class="wordmark" href="#top"><span class="mark" aria-hidden="true">✳</span><span data-brand>FRAME / ARCHIVE</span></a><a href="#top" class="back"><span data-text="back">返回顶部</span><span class="back-arrow" aria-hidden="true"></span></a></footer>
   <noscript><p class="shell">启用 JavaScript 后即可查看项目和个人信息。</p></noscript>
 </body>
 </html>

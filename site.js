@@ -65,7 +65,6 @@ function renderProject(project, copy) {
   const title = localized(project.title);
   const contribution = localized(project.contribution);
   const article = element("article", "project-card");
-  if (project.featured) article.classList.add("project-featured");
   if (project.image) {
     const image = element("img", "project-image");
     image.alt = localized(project.alt);

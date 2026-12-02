@@ -2,8 +2,7 @@ const siteText = {
   "zh-CN": {
     website: "个人网站", description: "个人网站，收录个人项目、工作经历和教育背景。",
     skip: "跳至正文", navigation: "主导航", languages: "网站语言",
-    about: "关于我", projects: "项目", contact: "联系",
-    browseProjects: "浏览项目",
+    about: "关于我", projects: "我的作品", contact: "联系",
     projectsTitle: "我的作品", contactTitle: "联系方式",
     jobTitle: "工作职务", highestEducation: "最高学历", contactPending: "联系方式待添加",
     filters: "筛选项目", all: "全部", technologies: "项目技术", sample: "示例项目",
@@ -16,8 +15,7 @@ const siteText = {
   en: {
     website: "Personal website", description: "A personal website featuring projects, work experience, and education.",
     skip: "Skip to content", navigation: "Main navigation", languages: "Website language",
-    about: "About me", projects: "Projects", contact: "Contact",
-    browseProjects: "Browse projects",
+    about: "About me", projects: "My Work", contact: "Contact",
     projectsTitle: "MY WORK", contactTitle: "GET IN TOUCH",
     jobTitle: "Job title", highestEducation: "Highest qualification", contactPending: "Contact details to be added",
     filters: "Filter projects", all: "All", technologies: "Project technologies", sample: "Sample project",
@@ -30,8 +28,7 @@ const siteText = {
   ja: {
     website: "個人サイト", description: "個人制作のプロジェクト、職歴、学歴を紹介するサイトです。",
     skip: "本文へ移動", navigation: "メインナビゲーション", languages: "サイトの言語",
-    about: "私について", projects: "ポートフォリオ", contact: "連絡先",
-    browseProjects: "制作物を見る",
+    about: "私について", projects: "私の作品", contact: "連絡先",
     projectsTitle: "私の作品", contactTitle: "お問い合わせ",
     jobTitle: "職種・役職", highestEducation: "最終学歴", contactPending: "連絡先は準備中です",
     filters: "制作物を絞り込む", all: "すべて", technologies: "使用技術", sample: "サンプル",
