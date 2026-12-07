@@ -56,13 +56,11 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .hero-frame i:nth-child(2) { top: 0; right: 0; border-width: 1px 1px 0 0; }
 .hero-frame i:nth-child(3) { bottom: 0; left: 0; border-width: 0 0 1px 1px; }
 .hero-frame i:nth-child(4) { bottom: 0; right: 0; border-width: 0 1px 1px 0; }
-.hero-inner { position: relative; min-height: clamp(23rem, 32vw, 32rem); display: flex; align-items: center; padding-block: 3.25rem 4rem; }
+.hero-inner { position: relative; min-height: 26rem; display: flex; align-items: center; padding-block: 3.25rem 4rem; }
 .hero-copy { width: min(100%, 40rem); }
-.eyebrow { display: flex; align-items: center; gap: .65rem; font-family: var(--mono); font-size: .79rem; font-weight: 600; letter-spacing: .105em; }
 .accent-rule { display: inline-block; width: 1.3rem; height: 2px; background: var(--lime); flex: none; }
 .hero h1 { margin: 1.1rem 0 1.15rem; font-family: var(--display); font-size: clamp(2.25rem, 4.2vw, 4.25rem); font-weight: 500; line-height: 1.14; letter-spacing: -.035em; overflow-wrap: anywhere; }
 :lang(en) .hero h1 { font-family: Georgia, serif; letter-spacing: -.045em; }
-.profile-role { font-weight: 500; font-size: 1.05rem; margin-bottom: .55rem; }
 .hero-description { max-width: 28rem; line-height: 1.65; color: #e0e1d9; }
 .hero-links { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.65rem; }
 .primary, .secondary { display: inline-flex; align-items: center; min-height: 3rem; padding: .65rem 1.1rem; border: 1px solid transparent; font-size: .9rem; font-weight: 600; transition: background .2s, border-color .2s; }
@@ -144,7 +142,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .language-switch button { min-inline-size: 2rem; min-block-size: 2.35rem; padding-inline: .3rem; }
   .language-full { display: none; }
   .language-short { display: inline; }
-  .hero-inner { min-height: clamp(24rem, 63svh, 32rem); align-items: end; padding-bottom: 3rem; }
   .hero-media img { object-position: 70% center; }
   .hero-media::after { background: linear-gradient(0deg,#090b0bf2 3%,#090b0ba8 46%,transparent 83%), linear-gradient(90deg,#090b0b32,transparent); }
   .hero-frame { inset: .75rem; }

@@ -3,12 +3,11 @@ window.portfolio = {
   brand: "FRAME / ARCHIVE",
   hero: { image: "assets/hero.jpg" },
   profile: {
-    name: { "zh-CN": "你的名字", en: "Your name", ja: "あなたの名前" },
-    role: { "zh-CN": "职业方向 · 专长", en: "Professional focus · Expertise", ja: "専門分野・得意領域" },
+    name: { "zh-CN": "伊知的房间", en: "ICHI’s Room", ja: "伊知の部屋" },
     bio: {
-      "zh-CN": "在这里写一句自我介绍，例如你的职业方向、专长或正在做的事。",
-      en: "Add a short introduction about your field, what you do best, or what you’re working on.",
-      ja: "専門分野や得意なこと、現在取り組んでいることを簡潔に紹介します。",
+      "zh-CN": "欢迎来我的秘密基地",
+      en: "Welcome to my secret base.",
+      ja: "私の秘密基地へようこそ。",
     },
     email: "",
     socials: [],
@@ -69,8 +68,8 @@ window.portfolio = {
   ],
   experience: [
     {
-      organization: { "zh-CN": "公司或机构名称", en: "Company or organization", ja: "企業・団体名" },
-      role: { "zh-CN": "职位名称", en: "Job title", ja: "役職・職種" },
+      organization: { "zh-CN": "某IT企业", en: "An IT Company", ja: "某IT企業" },
+      role: { "zh-CN": "系统工程师", en: "Systems Engineer", ja: "システムエンジニア" },
       start: "",
       end: "",
       highlights: [{
@@ -82,10 +81,10 @@ window.portfolio = {
   ],
   education: [
     {
-      school: { "zh-CN": "学校名称", en: "School or university", ja: "学校名" },
+      school: { "zh-CN": "某私立大学", en: "A Private University", ja: "某私立大学" },
       field: { "zh-CN": "专业名称", en: "Field of study", ja: "専攻" },
       highest: true,
-      degree: { "zh-CN": "学位", en: "Degree", ja: "学位" },
+      degree: { "zh-CN": "理工学硕士", en: "Master’s in Science and Engineering", ja: "理工学修士" },
       start: "",
       end: "",
       highlights: [],

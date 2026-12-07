@@ -28,8 +28,8 @@ const siteText = {
   ja: {
     website: "個人サイト", description: "個人制作のプロジェクト、職歴、学歴を紹介するサイトです。",
     skip: "本文へ移動", navigation: "メインナビゲーション", languages: "サイトの言語",
-    about: "私について", projects: "私の作品", contact: "連絡先",
-    projectsTitle: "私の作品", contactTitle: "お問い合わせ",
+    about: "私について", projects: "ポートフォリオ", contact: "連絡先",
+    projectsTitle: "ポートフォリオ", contactTitle: "お問い合わせ",
     jobTitle: "職種・役職", highestEducation: "最終学歴", contactPending: "連絡先は準備中です",
     filters: "制作物を絞り込む", all: "すべて", technologies: "使用技術", sample: "サンプル",
     contribution: "担当範囲", noProjects: "制作物は準備中です",

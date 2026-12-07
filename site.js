@@ -35,11 +35,8 @@ function element(tag, className, content) {
 
 function renderProfile() {
   const name = localized(profile.name);
-  const role = localized(profile.role);
   document.title = name + " — " + siteText[language].website;
   byId("profile-name").textContent = name;
-  byId("profile-role").textContent = role;
-  byId("profile-role").hidden = !role;
   byId("profile-bio").textContent = localized(profile.bio);
 
   const email = byId("email");
