@@ -60,7 +60,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .hero-copy { width: min(100%, 40rem); }
 .accent-rule { display: inline-block; width: 1.3rem; height: 2px; background: var(--lime); flex: none; }
 .hero h1 { margin: 1.1rem 0 1.15rem; font-family: var(--display); font-size: clamp(2.25rem, 4.2vw, 4.25rem); font-weight: 500; line-height: 1.14; letter-spacing: -.035em; overflow-wrap: anywhere; }
-:lang(en) .hero h1 { font-family: Georgia, serif; letter-spacing: -.045em; }
 .hero-description { max-width: 28rem; line-height: 1.65; color: #e0e1d9; }
 .hero-links { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.65rem; }
 .primary, .secondary { display: inline-flex; align-items: center; min-height: 3rem; padding: .65rem 1.1rem; border: 1px solid transparent; font-size: .9rem; font-weight: 600; transition: background .2s, border-color .2s; }
@@ -99,7 +98,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .about { padding-block: clamp(1.5rem, 3.5vw, 3rem); }
 .about-facts { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .8rem clamp(1.25rem, 4vw, 4rem); margin: .95rem 0 0; }
 .about-facts > div { padding-top: .65rem; border-top: 1px solid var(--line); }
-.about-facts dt { font-size: .875rem; color: var(--muted); }
+.about-facts dt { font-size: .875rem; line-height: 1.4; color: var(--muted); }
 .about-facts dd { margin: .2rem 0 0; font-size: 1rem; line-height: 1.45; overflow-wrap: anywhere; }
 .contact-inner { display: grid; gap: .65rem; padding-block: clamp(1.15rem, 2.5vw, 2rem); }
 .contact-copy p { color: var(--muted); line-height: 1.7; }
@@ -146,7 +145,12 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .hero-media::after { background: linear-gradient(0deg,#090b0bf2 3%,#090b0ba8 46%,transparent 83%), linear-gradient(90deg,#090b0b32,transparent); }
   .hero-frame { inset: .75rem; }
   .hero h1 { font-size: clamp(2rem, 8vw, 3rem); }
-  .work-heading { padding-bottom: 1.15rem; }
+  .work-heading { min-width: 0; padding-bottom: 1.15rem; }
+  .work-heading .filters { flex-wrap: nowrap; max-width: 100%; overflow-x: auto; padding: .25rem; }
+  .work-heading .filters button { flex: none; white-space: nowrap; }
+  .work-heading .filters button:focus-visible { outline-offset: 1px; }
+  .about-facts dd { min-block-size: 3lh; }
+  .project-summary { min-block-size: 2lh; }
   .project-grid { grid-template-columns: minmax(0,1fr); gap: 1.25rem; }
 }
 @media (max-width: 350px) {
