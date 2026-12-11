@@ -72,9 +72,10 @@ function renderProject(project, copy) {
 
   const body = element("div", "project-body");
   const meta = element("div", "project-meta");
-  meta.append(element("span", "category", localized(project.category)));
+  if (project.showCategory !== false) meta.append(element("span", "category", localized(project.category)));
   if (project.sample) meta.append(element("span", "sample", copy.sample));
-  body.append(meta, element("h3", "project-title", title));
+  if (meta.childElementCount) body.append(meta);
+  body.append(element("h3", "project-title", title));
   body.append(element("p", "project-summary", localized(project.description)));
   if (contribution) {
     body.append(element("p", "project-role", copy.contribution + " · " + contribution));
